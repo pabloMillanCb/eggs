@@ -1,0 +1,50 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>My blog</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <div class="gradient">
+      <div class="cabecera">
+        <!-- Cabecera -->
+        <img
+          class="avatar"
+          src="https://cdn.bsky.app/img/avatar/plain/did:plc:nlrfnxztueoow5cpto524dir/bafkreidvxvgjg2odbmwrwuyxjhwplrff33jkdoe7mho63bmm5utxdzimdm"
+          alt="Avatar"
+        />
+        <div class="center-title">
+          <img
+            class="pointer"
+            src="static/pointer-center.png"
+            style="padding-right: 10px;"
+          />
+          <h1>Canal Textos</h1>
+        </div>
+      </div>
+      {% for post in posts %}
+        <a href=" {{ post["url"] }}" class="post-card">
+          <img src="{{ post["thumbnail"] }}" alt="monito" class="channel" />
+          <div class="vertical-flex">
+            <div
+              style="display: flex; 
+              justify-content: center; 
+              align-items: center;
+              margin-bottom: 10px;"
+            >
+              <img
+                src="static/arrow.png"
+                alt=""
+                style="width: 15px; margin-right: 10px;"
+              />
+              <p class="post-title">{{ post["title"] }}</p>
+            </div>
+
+            <p class="post-date">{{ post["date"] }}</p>
+          </div>
+        </a>
+      {% endfor %}
+    </div>
+  </body>
+</html>

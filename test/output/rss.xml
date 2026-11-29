@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title />
+    <description />
+    <link />
+    <language />
+    <item>
+      <title>Xanadu Next</title>
+      <description>Sample content</description>
+      <link>posts/sample_post_3.html</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xanadu Next</title>
+      <description>Sample content</description>
+      <link>posts/sample_post_2.html</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xanadu Next</title>
+      <description>Sample content</description>
+      <link>posts/sample_post_1.html</link>
+      <pubDate>Mon, 06 Jul 2026 00:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

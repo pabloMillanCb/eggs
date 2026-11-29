@@ -1,0 +1,20 @@
+<!Doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{{ post[title] }}</title>
+    <link rel="stylesheet" href="/styles/style.css" />
+  </head>
+  <body>
+    <div class="main-post-div">
+      <h1>{{ post["title"] }}</h1>
+      <img
+        src="{{ post["thumbnail"] }}"
+        alt="monito"
+        width="150"
+        height="100"
+      />
+      {{ post["content"] }}
+    </div>
+  </body>
+</html>
